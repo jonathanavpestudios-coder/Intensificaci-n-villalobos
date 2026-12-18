@@ -7,10 +7,6 @@
 ## Descripción
 Página web educativa sobre el videojuego Age of Mythology clásico. Incluye información general, datos con fuentes, mitologías, galería editable de seis imágenes, un espacio para un video explicativo y enlaces externos.
 
-## Cómo abrir el proyecto
-1. Descargá y descomprimí la carpeta.
-2. Abrí `index.html` en un navegador o abrí la carpeta con Visual Studio Code.
-3. Para trabajar localmente, podés usar la extensión Live Server de Visual Studio Code.
 
 ## Organización
 - `index.html`: estructura y contenido.
