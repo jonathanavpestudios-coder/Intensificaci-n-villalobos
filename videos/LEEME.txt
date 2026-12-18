@@ -1,0 +1,1 @@
+Colocá aquí tu video explicativo, por ejemplo explicacion.mp4. Para GitHub Pages, considerá usar YouTube si el archivo es pesado.
