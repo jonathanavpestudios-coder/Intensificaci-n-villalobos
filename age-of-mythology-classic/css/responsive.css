@@ -10,7 +10,7 @@
 @media (max-width: 680px) {
   :root { --header: 66px; }
   .site-header { height: var(--header); }
-  .brand { font-size: 11px; letter-spacing: .8px; }
+  .brand { font-size: 11px; letter-spacing: .8px; } 
   .brand-mark { font-size: 21px; }
   .menu-toggle { display: block; }
   .main-nav { display: none; position: absolute; top: var(--header); left: 0; right: 0; padding: 12px 5vw 18px; flex-direction: column; gap: 0; background: rgba(8,14,24,.98); border-bottom: 1px solid var(--line); }
