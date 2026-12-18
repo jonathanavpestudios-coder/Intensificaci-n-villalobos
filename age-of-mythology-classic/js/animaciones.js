@@ -1,4 +1,4 @@
-/* Animaciones que se repiten al entrar y salir de pantalla.
+/* he puesto una Animaciones que se repiten al entrar y salir de pantalla.
    Al bajar: aparecen desde abajo y se retiran hacia arriba.
    Al subir: aparecen desde arriba y se retiran hacia abajo. */
 document.addEventListener("DOMContentLoaded", () => {
